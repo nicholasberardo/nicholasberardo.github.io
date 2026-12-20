@@ -88,6 +88,15 @@
   .pub .title { font-weight: 500; }
   .pub .meta { color: var(--muted); font-size: .95rem; }
 
+  /* ---------- demo video ---------- */
+  .demo { margin: 0; }
+  .demo video {
+    display: block; width: 100%; max-width: 32rem; height: auto;
+    aspect-ratio: 640 / 636; background: #000; border-radius: 8px;
+    border: 1px solid var(--rule);
+  }
+  .demo figcaption { margin-top: .75rem; color: var(--muted); font-size: .95rem; max-width: 40rem; }
+
   .timeline { list-style: none; margin: 0; padding: 0; }
   .timeline li { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: .6rem 0; }
   .timeline .when { color: var(--muted); font-variant-numeric: tabular-nums; font-size: .95rem; padding-top: .1rem; }
@@ -111,7 +120,7 @@
       <li><a href="mailto:nicholas.berardo.00@gmail.com">Email</a></li>
       <!-- <li><a href="https://github.com/YOUR-USERNAME">GitHub</a></li> -->
       <!-- <li><a href="https://scholar.google.com/">Google Scholar</a></li> -->
-      <!-- <li><a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a></li> -->
+      <li><a href="https://www.linkedin.com/in/nicholas-berardo-116101272/">LinkedIn</a></li>
       <!-- <li><a href="cv.pdf">CV (PDF)</a></li> -->
     </ul>
     
@@ -144,6 +153,23 @@
     </div>
   </section>
 
+  <section id="demo">
+    <div class="wrap">
+      <h2>Current status</h2>
+      <figure class="demo">
+        <video controls muted loop playsinline preload="metadata" poster="media/poster.jpg">
+          <source src="media/demo.webm" type="video/webm">
+          <source src="media/demo.mp4" type="video/mp4">
+          Your browser doesn't support embedded video. <a href="media/demo.mp4">Download the demo</a>.
+        </video>
+        <figcaption>A recent run of the bimanual cable-insertion setup on the real robot. The 
+          VLA model used is pi0.5 and was trained with LoRA on demos + DAgger. In this run the model
+          is able to complete the three subtasks successfully.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
   <!-- <section id="publications">
     <div class="wrap">
       <h2>Publications</h2>
@@ -151,7 +177,7 @@
         <div class="title"><a href="#">Paper title goes here</a></div>
         <div class="meta"><strong>N. Berardo</strong>, A. Coauthor, B. Coauthor. Venue, Year.</div>
       </div>
-    </div>
+    </div> 
   </section> -->
 
   <section id="experience">
