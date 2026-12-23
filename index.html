@@ -106,19 +106,43 @@
   }
 
   footer { padding: 2.5rem 0 4rem; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--rule); }
+
+    /* ---------- nav ---------- */
+  html { scroll-padding-top: 3.5rem; } /* keeps headings from hiding under the menu */
+  nav.menu {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--paper); border-bottom: 1px solid var(--rule);
+  }
+  nav.menu ul {
+    display: flex; flex-wrap: wrap; gap: .25rem 1.25rem;
+    list-style: none; margin-top: 0; margin-bottom: 0;
+    padding-top: .75rem; padding-bottom: .75rem;
+    font-size: .95rem; font-weight: 500;
+  }
+  nav.menu a { color: var(--muted); text-decoration: none; }
+  nav.menu a:hover { color: var(--accent); }
 </style>
 </head>
 <body>
+
+<nav class="menu" aria-label="Main">
+  <ul class="wrap">
+    <li><a href="#about">About</a></li>
+    <li><a href="#demo">Demo</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#experience">Experience</a></li>
+  </ul>
+</nav>
 
 <header class="hero">
   <div class="wrap">
     <h1>Nicholas Berardo</h1>
     <p class="lede">
-      Robotics researcher assistant at <strong>CSEM</strong>. M.Sc in Computer Engineering at Politecnico di Torino.
+      Robotics research assistant at <strong>CSEM</strong>. M.Sc in Computer Engineering at Politecnico di Torino.
     </p>
     <ul class="links">
       <li><a href="mailto:nicholas.berardo.00@gmail.com">Email</a></li>
-      <!-- <li><a href="https://github.com/YOUR-USERNAME">GitHub</a></li> -->
+      <li><a href="https://github.com/nicholasberardo" target="_blank">GitHub</a></li> 
       <!-- <li><a href="https://scholar.google.com/">Google Scholar</a></li> -->
       <li><a href="https://www.linkedin.com/in/nicholas-berardo-116101272/" target="_blank">LinkedIn</a></li>
       <!-- <li><a href="cv.pdf">CV (PDF)</a></li> -->
@@ -185,7 +209,7 @@ Segmentation</a></div>
     <div class="wrap">
       <h2>Experience and education</h2>
       <ul class="timeline">
-        <li><div class="when">Jun 2026 – now</div><div class="what">Internship at CSEM, Robotics researcher<span>Bimanual manipulation, VLA policies, Reinforcement Learning</span></div></li>
+        <li><div class="when">Jun 2026 – now</div><div class="what">Internship at CSEM, Robotics research assistant<span>Bimanual manipulation, VLA policies, Reinforcement Learning</span></div></li>
         <li><div class="when">Mar 2025 – Mar 2026</div><div class="what">Researcher, Politecnico di Torino<span>Synthetic data for anomaly segmentation, CARLA</span></div></li>
         <li><div class="when">2022 – 2025</div><div class="what">M.Sc. Computer Engineering, Politecnico di Torino<span>Computer vision, machine learning</span></div></li>
         <li><div class="when">2019 – 2022</div><div class="what">B.Sc. Computer Science, Università degli studi di Torino<span>Programming, Computer architecture, Networks</span></div></li>
